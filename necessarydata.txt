@@ -1,0 +1,28 @@
+bookingsShow.php ---->
+            <div class="flex flex-col md:flex-row bg-white shadow-md rounded-lg p-4">
+                <img src="home.jpeg" alt="Hostel 1" class="w-full md:w-40 h-40 object-cover rounded-md">
+                <div class="md:ml-4 mt-4 md:mt-0 flex-1">
+                    <h3 class="text-xl font-semibold">Hostel 1</h3>
+                    <p>Booking ID: 12345</p>
+                    <p>Check-in: 01-Aug-2024</p>
+                    <p>Check-out: 05-Aug-2024</p>
+                    <div class="flex space-x-4 mt-4">
+                        <button class="bg-green-500 text-white px-4 py-2 rounded-md" onclick="viewBooking('12345')">View</button>
+                        <button class="bg-red-500 text-white px-4 py-2 rounded-md" onclick="cancelBooking('12345')">Cancel</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row bg-white shadow-md rounded-lg p-4">
+                <img src="home.jpeg" alt="Hostel 2" class="w-full md:w-40 h-40 object-cover rounded-md">
+                <div class="md:ml-4 mt-4 md:mt-0 flex-1">
+                    <h3 class="text-xl font-semibold">Hostel 2</h3>
+                    <p>Booking ID: 67890</p>
+                    <p>Check-in: 10-Aug-2024</p>
+                    <p>Check-out: 15-Aug-2024</p>
+                    <div class="flex space-x-4 mt-4">
+                        <button class="bg-green-500 text-white px-4 py-2 rounded-md" onclick="viewBooking('67890')">View</button>
+                        <button class="bg-red-500 text-white px-4 py-2 rounded-md" onclick="cancelBooking('67890')">Cancel</button>
+                    </div>
+                </div>
+            </div>

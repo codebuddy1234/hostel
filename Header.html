@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+    <header class="bg-blue-600 text-white shadow-lg">
+        <div class="container mx-auto flex items-center justify-between py-4 px-6">
+            <h1 class="text-3xl font-bold">HostelFinder</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="home.php" class="hover:text-blue-200">Home</a>
+                <a href="hostels.php" class="hover:text-blue-200">Hostels</a>
+                <a href="bookingsShow.php" class="hover:text-blue-200">Bookings</a>
+                <a href="reviews.php" class="hover:text-blue-200">Reviews</a>
+                <a href="profile.php" class="hover:text-blue-200">Profile</a>
+                <a href="logout.php" class="bg-white text-blue-600 px-4 py-1 rounded hover:text-red-400">Logout</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-white focus:outline-none">
+                    <i class="fas fa-bars fa-2x"></i>
+                </button>
+            </div>
+        </div>
+       <!-- Mobile Menu -->
+       <div id="menu" class="hidden md:hidden bg-blue-600 text-white">
+        <nav class="flex flex-col items-center space-y-4 py-4">
+            <a href="home.php" class="hover:text-blue-200">Home</a>
+            <a href="hostels.php" class="hover:text-blue-200">Hostels</a>
+            <a href="bookingsShow.php" class="hover:text-blue-200">Bookings</a>
+            <a href="reviews.php" class="hover:text-blue-200">Reviews</a>
+            <a href="profile.php" class="hover:text-blue-200">Profile</a>
+            <a href="logout.php" class="bg-white text-blue-600 px-4 py-1 rounded hover:text-red-400">Logout</a>
+        </nav>
+    </div>
+</header>
+<script> // Toggle mobile menu
+    document.getElementById('menu-btn').addEventListener('click', function () {
+        document.getElementById('menu').classList.toggle('hidden');
+    });</script>
+</body>
+
+</html>

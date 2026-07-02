@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Tailwind CSS CDN -->
+</head>
+
+<body class="bg-gray-100 h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-md rounded-lg p-8 max-w-md w-full">
+    <h1 class="text-3xl font-bold text-center mb-6">Login</h1>
+    <form method="post" action="login.php" class="space-y-6">
+      <div class="relative">
+        <i class="fas fa-envelope absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-800"></i>
+        <input type="email" name="email" id="email" placeholder="Email" required class="pl-10 py-3 border border-gray-300 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+        <label for="email" class="sr-only">Email</label>
+      </div>
+      <div class="relative">
+        <i class="fas fa-lock absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-800"></i>
+        <input type="password" name="password" id="password" placeholder="Password" required class="pl-10 py-3 border border-gray-300 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+        <label for="password" class="sr-only">Password</label>
+      </div>
+      <p class="text-right">
+        <a href="#" class="text-blue-500 hover:underline">Forgot Password?</a>
+      </p>
+      <input type="submit" class="w-full py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors duration-300" value="Sign In" name="signIn">
+    </form>
+    <div class="mt-6 text-center">
+      <p class="text-gray-600">Don't have an account yet?</p>
+      <a href="register.html" id="signUpButton" class="text-blue-500 hover:underline">Register</a>
+    </div>
+  </div>
+
+</body>
+
+</html>

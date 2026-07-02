@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Finder</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+    <header class="bg-blue-600 text-white shadow-lg">
+        <div class="container mx-auto flex items-center justify-between py-4 px-6">
+            <h1 class="text-3xl font-bold">HostelFinder</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-blue-200">Home</a>
+                <a href="#features" class="hover:text-blue-200">Features</a>
+                <a href="#reviews" class="hover:text-blue-200">Reviews</a>
+                <a href="#contact" class="hover:text-blue-200">Contact</a>
+                <a href="login.html" class="bg-white text-blue-600 px-4 py-2 rounded hover:bg-gray-100">Login</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-white focus:outline-none">
+                    <i class="fas fa-bars fa-2x"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="menu" class="hidden md:hidden bg-blue-600 text-white">
+            <nav class="flex flex-col items-center space-y-4 py-4">
+                <a href="#home" class="hover:text-blue-200">Home</a>
+                <a href="#features" class="hover:text-blue-200">Features</a>
+                <a href="#reviews" class="hover:text-blue-200">Reviews</a>
+                <a href="#contact" class="hover:text-blue-200">Contact</a>
+                <a href="login.html" class="bg-white text-blue-600 px-4 py-2 rounded hover:bg-gray-100">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="relative bg-blue-400 text-white">
+        <div id="carouselExampleIndicators" class="relative w-full overflow-hidden">
+            <div class="slides relative w-full flex transition-transform duration-700 ease-in-out">
+                <!-- Slide 1 -->
+                <div class="slide min-w-full bg-cover bg-center"
+                    style="background-image: url('imagesforslidehome/hostelpresen/slidee.avif');"></div>
+                <!-- Slide 2 -->
+                <div class="slide min-w-full bg-cover bg-center"
+                    style="background-image: url('imagesforslidehome/hostelpresen/slide0.jpg');"></div>
+                <!-- Slide 3 -->
+                <div class="slide min-w-full bg-cover bg-center"
+                    style="background-image: url('imagesforslidehome/hostelpresen/slide2.webp');"></div>
+            </div>
+
+            <!-- Carousel Indicators -->
+            <div
+                class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-3 z-10">
+                <button class="carousel-indicator w-3 h-3 bg-white rounded-full cursor-pointer" data-slide="0"></button>
+                <button class="carousel-indicator w-3 h-3 bg-white rounded-full cursor-pointer" data-slide="1"></button>
+                <button class="carousel-indicator w-3 h-3 bg-white rounded-full cursor-pointer" data-slide="2"></button>
+            </div>
+        </div>
+        <div class="container mx-auto text-center py-16 px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to HostelFinder</h1>
+            <p class="text-xl md:text-2xl">Your gateway to finding the perfect hostel.</p>
+        </div>
+    </section>
+
+    <section id="intro" class="py-12 bg-white">
+        <div id="carouselIntroImages" class="relative w-full overflow-hidden">
+            <div class="slides relative w-full flex transition-transform duration-700 ease-in-out">
+                <!-- Intro Slide 1 -->
+                <div class="slide min-w-full bg-cover bg-center"
+                    style="background-image: url('imagesforslidehome/hostelpresen/slidee.avif'); height: 400px;"></div>
+                <!-- Intro Slide 2 -->
+                <div class="slide min-w-full bg-cover bg-center"
+                    style="background-image: url('imagesforslidehome/hostelpresen/slide0.jpg'); height: 400px;"></div>
+                <!-- Intro Slide 3 -->
+                <div class="slide min-w-full bg-cover bg-center"
+                    style="background-image: url('imagesforslidehome/hostelpresen/slide2.webp'); height: 400px;"></div>
+            </div>
+
+            <!-- Intro Carousel Indicators -->
+            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-3 z-10">
+                <button class="carousel-indicator w-3 h-3 bg-blue-600 rounded-full cursor-pointer"
+                    data-slide="0"></button>
+                <button class="carousel-indicator w-3 h-3 bg-blue-600 rounded-full cursor-pointer"
+                    data-slide="1"></button>
+                <button class="carousel-indicator w-3 h-3 bg-blue-600 rounded-full cursor-pointer"
+                    data-slide="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4 lg:px-6">
+            <h2 class="text-3xl font-bold text-center mb-8">Why Choose Us?</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="card bg-white shadow-md p-6 rounded-lg text-center w-full sm:w-1/2 lg:w-1/3">
+                    <i class="fas fa-search-location text-blue-600 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Easy Search</h3>
+                    <p>Find the best hostels with our advanced search and filtering options.</p>
+                </div>
+                <div class="card bg-white shadow-md p-6 rounded-lg text-center w-full sm:w-1/2 lg:w-1/3">
+                    <i class="fas fa-star text-blue-600 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Top Reviews</h3>
+                    <p>Read reviews from verified users to make the best choice.</p>
+                </div>
+                <div class="card bg-white shadow-md p-6 rounded-lg text-center w-full sm:w-1/2 lg:w-1/3">
+                    <i class="fas fa-map-marked-alt text-blue-600 text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Interactive Maps</h3>
+                    <p>Explore hostels with our interactive map feature.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-12 bg-white">
+        <div class="container mx-auto px-4 lg:px-6">
+            <h2 class="text-3xl font-bold text-center mb-8">User Reviews</h2>
+            <div class="flex flex-wrap justify-center gap-8">
+                <div class="card bg-gray-100 shadow-md p-6 rounded-lg text-center w-full sm:w-1/2 lg:w-1/3">
+                    <p class="mb-4">"Great experience! Found the perfect hostel for my trip."</p>
+                    <h3 class="text-lg font-bold">- Lokesh sapkale</h3>
+                </div>
+                <div class="card bg-gray-100 shadow-md p-6 rounded-lg text-center w-full sm:w-1/2 lg:w-1/3">
+                    <p class="mb-4">"Very user-friendly and lots of options to choose from."</p>
+                    <h3 class="text-lg font-bold">- Rohan Sapkale</h3>
+                </div>
+                <div class="card bg-gray-100 shadow-md p-6 rounded-lg text-center w-full sm:w-1/2 lg:w-1/3">
+                    <p class="mb-4">"Highly recommend HostelFinder to all travelers."</p>
+                    <h3 class="text-lg font-bold">- Nikhil pardeshi</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4 lg:px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Contact Us</h2>
+            <p class="text-lg">Email: contact@hostelfinder.com</p>
+            <p class="text-lg">Phone: +123 456 7890</p>
+            <p class="text-lg">Address: 123 Hostel Street, City, Country</p>
+        </div>
+    </section>
+
+    <footer class="bg-blue-600 text-white py-6">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2024 HostelFinder. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle mobile menu
+        document.getElementById('menu-btn').addEventListener('click', function () {
+            document.getElementById('menu').classList.toggle('hidden');
+        });
+
+        // Carousel functionality
+        const slides = document.querySelectorAll('#carouselIntroImages .slide');
+        const indicators = document.querySelectorAll('#carouselIntroImages .carousel-indicator');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            const offset = -index * 100;
+            slides.forEach(slide => {
+                slide.style.transform = `translateX(${offset}%)`;
+            });
+            indicators.forEach(indicator => indicator.classList.remove('bg-blue-600'));
+            indicators[index].classList.add('bg-blue-600');
+        }
+
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentIndex = index;
+                showSlide(index);
+            });
+        });
+
+        setInterval(() => {
+            currentIndex = (currentIndex + 1) % indicators.length;
+            showSlide(currentIndex);
+        }, 5000);
+    </script>
+
+</body>
+
+</html>
